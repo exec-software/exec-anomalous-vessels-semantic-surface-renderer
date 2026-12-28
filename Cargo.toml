@@ -17,5 +17,5 @@ bench = false
 
 [dependencies]
 anomalous-abi.workspace = true
-anomalous-desktop-renderer = { path = "../../crates/anomalous-desktop-renderer", features = ["transport"] }
+anomalous-desktop-renderer = { path = "../../crates/desktop-renderer", features = ["transport"] }
 anomalous-desktop-transport.workspace = true
